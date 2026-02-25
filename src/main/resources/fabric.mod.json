@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "minecode",
+  "version": "${version}",
+  "name": "MineCode",
+  "description": "Chat with Claude Code directly from Minecraft chat",
+  "authors": ["arm4x"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.minecode.MineCode"],
+    "client": ["com.minecode.client.MineCodeClient"]
+  },
+  "mixins": [
+    "minecode.mixins.json",
+    {
+      "config": "minecode.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.4",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
